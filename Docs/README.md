@@ -1,6 +1,6 @@
 # Indie Game Geeks
 
-[Version: 0.1.49](https://github.com/StoicDreams/IndieGameGeeks)
+[Version: 0.1.50](https://github.com/StoicDreams/IndieGameGeeks)
 
 [WebUI](https://github.com/StoicDreams/WebUI)
 
